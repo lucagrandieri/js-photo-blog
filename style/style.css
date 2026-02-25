@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-image: url(../img/wall.png);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    font-family: "Edu TAS Beginner";
+    font-size: 5rem;
+    margin: 3rem 0 3rem 0;
+}
+
+main {
+    background-image: url(../img/cork.png);
+    height: 100vh;
+    display: flex;
+}
+
+.card-container {
+    background-color: white;
+    padding: 1rem;
+    position: relative;
+    display: inline-block;
+    width: 650px;
+}
+
+.pin {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 40px;
+}
+
+.placeholder {
+    background-color: green;
+    width: 600px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+}
+
+.text-container {
+    width: 80%;
+    height: 80%;
+}
+
+.card-text {
+    font-family: "Sometype Mono", monospace;
+    font-size: 2rem;
+}
